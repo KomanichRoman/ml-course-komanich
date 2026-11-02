@@ -35,3 +35,13 @@ Thumbs.db
 
 # Служебные файлы CatBoost
 catboost_info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Служебные файлы моделей
+lightgbm_info/
+*.log
