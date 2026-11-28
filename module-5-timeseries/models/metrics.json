@@ -1,0 +1,293 @@
+{
+  "models": {
+    "Naive": {
+      "RMSE": 213.91336697698105,
+      "MAE": 129.46428571428572,
+      "MAPE": 36.607142857142854,
+      "sMAPE": 22.857142857142858,
+      "MASE": 2.0961802784428483
+    },
+    "SeasonalNaive": {
+      "RMSE": 213.91336697698105,
+      "MAE": 129.46428571428572,
+      "MAPE": 36.607142857142854,
+      "sMAPE": 22.857142857142858,
+      "MASE": 2.0961802784428483
+    },
+    "SeasonalNaive_168": {
+      "RMSE": 213.91336697698105,
+      "MAE": 129.46428571428572,
+      "MAPE": 36.607142857142854,
+      "sMAPE": 22.857142857142858,
+      "MASE": 2.0961802784428483
+    },
+    "ETS": {
+      "RMSE": 208.87748576275996,
+      "MAE": 131.79902887828604,
+      "MAPE": 36.517819156208034,
+      "sMAPE": 23.211175544884117,
+      "MASE": 2.13398253833719
+    },
+    "SARIMA": {
+      "RMSE": 205.64868509619563,
+      "MAE": 154.55040799126476,
+      "MAPE": 38.89796643774909,
+      "sMAPE": 26.510097113018773,
+      "MASE": 2.5023543401887958
+    },
+    "ARIMAX+Fourier": {
+      "RMSE": 210.71261935855932,
+      "MAE": 135.08640416065563,
+      "MAPE": 37.11194232773574,
+      "sMAPE": 23.61897476686392,
+      "MASE": 2.1872090416676233
+    },
+    "GB (recursive)": {
+      "RMSE": 214.15506822393093,
+      "MAE": 129.9067034900219,
+      "MAPE": 36.68553284036248,
+      "sMAPE": 22.913988050023207,
+      "MASE": 2.1033435467620927
+    }
+  },
+  "best_model": "Naive",
+  "best_mase": 2.0961802784428483,
+  "horizon": 168,
+  "strategy": "recursive",
+  "mase_scale_train": 61.76199969329858,
+  "interval_model": "ARIMAX+Fourier",
+  "coverage_95": 0.8511904761904762,
+  "interval_width": 510.0596079712465,
+  "mae_by_day": [
+    250.0,
+    312.5,
+    250.0,
+    93.75,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "backtest": [
+    {
+      "Client": "MT_001",
+      "Fold": 1,
+      "Train_end": "2014-12-04 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_001",
+      "Fold": 2,
+      "Train_end": "2014-12-11 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_001",
+      "Fold": 3,
+      "Train_end": "2014-12-18 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_001",
+      "Fold": 4,
+      "Train_end": "2014-12-25 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_050",
+      "Fold": 1,
+      "Train_end": "2014-12-04 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_050",
+      "Fold": 2,
+      "Train_end": "2014-12-11 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_050",
+      "Fold": 3,
+      "Train_end": "2014-12-18 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_050",
+      "Fold": 4,
+      "Train_end": "2014-12-25 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_100",
+      "Fold": 1,
+      "Train_end": "2014-12-04 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_100",
+      "Fold": 2,
+      "Train_end": "2014-12-11 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_100",
+      "Fold": 3,
+      "Train_end": "2014-12-18 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_100",
+      "Fold": 4,
+      "Train_end": "2014-12-25 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_200",
+      "Fold": 1,
+      "Train_end": "2014-12-04 00:00:00",
+      "MASE_SNaive24": 0.0,
+      "MASE_SNaive168": 0.0,
+      "MASE_GB": 0.008454314707743712
+    },
+    {
+      "Client": "MT_200",
+      "Fold": 2,
+      "Train_end": "2014-12-11 00:00:00",
+      "MASE_SNaive24": 0.0,
+      "MASE_SNaive168": 0.0,
+      "MASE_GB": 0.007962634733435331
+    },
+    {
+      "Client": "MT_200",
+      "Fold": 3,
+      "Train_end": "2014-12-18 00:00:00",
+      "MASE_SNaive24": 0.0,
+      "MASE_SNaive168": 0.0,
+      "MASE_GB": 0.00937079481917314
+    },
+    {
+      "Client": "MT_200",
+      "Fold": 4,
+      "Train_end": "2014-12-25 00:00:00",
+      "MASE_SNaive24": 2.0961802784428483,
+      "MASE_SNaive168": 2.0961802784428483,
+      "MASE_GB": 2.1033435467620927
+    },
+    {
+      "Client": "MT_300",
+      "Fold": 1,
+      "Train_end": "2014-12-04 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_300",
+      "Fold": 2,
+      "Train_end": "2014-12-11 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_300",
+      "Fold": 3,
+      "Train_end": "2014-12-18 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    },
+    {
+      "Client": "MT_300",
+      "Fold": 4,
+      "Train_end": "2014-12-25 00:00:00",
+      "MASE_SNaive24": NaN,
+      "MASE_SNaive168": NaN,
+      "MASE_GB": NaN
+    }
+  ],
+  "backtest_by_client": [
+    {
+      "Client": "MT_001",
+      "MASE_GB_mean": NaN,
+      "MASE_GB_std": NaN,
+      "SNaive24_mean": NaN,
+      "SNaive168_mean": NaN
+    },
+    {
+      "Client": "MT_050",
+      "MASE_GB_mean": NaN,
+      "MASE_GB_std": NaN,
+      "SNaive24_mean": NaN,
+      "SNaive168_mean": NaN
+    },
+    {
+      "Client": "MT_100",
+      "MASE_GB_mean": NaN,
+      "MASE_GB_std": NaN,
+      "SNaive24_mean": NaN,
+      "SNaive168_mean": NaN
+    },
+    {
+      "Client": "MT_200",
+      "MASE_GB_mean": 0.5322828227556112,
+      "MASE_GB_std": 1.047373978559017,
+      "SNaive24_mean": 0.5240450696107121,
+      "SNaive168_mean": 0.5240450696107121
+    },
+    {
+      "Client": "MT_300",
+      "MASE_GB_mean": NaN,
+      "MASE_GB_std": NaN,
+      "SNaive24_mean": NaN,
+      "SNaive168_mean": NaN
+    }
+  ],
+  "backtest_mean_mase_mt200": 0.5322828227556112,
+  "backtest_std_mase_mt200": 1.047373978559017,
+  "leakage_demo": {
+    "shuffle_with_leak_r2": 0.9847756757780258,
+    "timesplit_with_leak_r2": 0.6809225236363219,
+    "honest_r2": 0.6657958820974473
+  },
+  "strategy_comparison": [
+    {
+      "Model": "GB (recursive)",
+      "RMSE": 214.15506822393093,
+      "MAE": 129.9067034900219,
+      "sMAPE": 22.913988050023207,
+      "MASE": 2.1033435467620927
+    },
+    {
+      "Model": "GB (direct)",
+      "RMSE": 218.7810392508931,
+      "MAE": 142.88362492879045,
+      "sMAPE": 24.59826242968298,
+      "MASE": 2.313455290280925
+    }
+  ],
+  "direct_train_seconds": 46.06556844711304
+}

@@ -1,0 +1,50 @@
+{
+  "order": [
+    2,
+    1,
+    2
+  ],
+  "seasonal_order": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trend": "n",
+  "exog_cols": [
+    "is_weekend",
+    "sin24_1",
+    "cos24_1",
+    "sin24_2",
+    "cos24_2",
+    "sin24_3",
+    "cos24_3",
+    "sin168_1",
+    "cos168_1",
+    "sin168_2",
+    "cos168_2"
+  ],
+  "param_order": [
+    "is_weekend",
+    "sin24_1",
+    "cos24_1",
+    "sin24_2",
+    "cos24_2",
+    "sin24_3",
+    "cos24_3",
+    "sin168_1",
+    "cos168_1",
+    "sin168_2",
+    "cos168_2",
+    "ar.L1",
+    "ar.L2",
+    "ma.L1",
+    "ma.L2",
+    "sigma2"
+  ],
+  "train_start": "2014-09-26 01:00:00",
+  "train_end": "2014-12-25 00:00:00",
+  "freq": "h",
+  "enforce_stationarity": true,
+  "enforce_invertibility": true
+}
