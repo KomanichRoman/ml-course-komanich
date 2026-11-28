@@ -25,6 +25,6 @@
 | 2 | Lasso | R² = 0.90 | 2026-10-13 |
 | 3 | LightGBM (Optuna) | ROC-AUC = 0.8468 | 2026-10-27 |
 | 4 | LightGBM (Optuna) | ROC-AUC = 0.9309 | 2026-11-03 |
-| 5 | SARIMA | MASE = 1.740 | 2026-11-28 |
+| 5 | SARIMA | MASE = 1.740 | 2026-12-01 |
 | 6 | — | — | — |
 | 7 | — | — | — |
