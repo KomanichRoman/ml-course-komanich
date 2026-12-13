@@ -42,8 +42,8 @@
     "ma.L2",
     "sigma2"
   ],
-  "train_start": "2014-09-26 01:00:00",
-  "train_end": "2014-12-25 00:00:00",
+  "train_start": "2014-09-26 00:00:00",
+  "train_end": "2014-12-24 23:00:00",
   "freq": "h",
   "enforce_stationarity": true,
   "enforce_invertibility": true

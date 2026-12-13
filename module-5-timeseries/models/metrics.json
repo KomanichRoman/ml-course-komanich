@@ -1,293 +1,293 @@
 {
   "models": {
     "Naive": {
-      "RMSE": 213.91336697698105,
-      "MAE": 129.46428571428572,
-      "MAPE": 36.607142857142854,
-      "sMAPE": 22.857142857142858,
-      "MASE": 2.0961802784428483
+      "RMSE": 3651.2393639498828,
+      "MAE": 2906.095238095238,
+      "MAPE": 28.125939176535002,
+      "sMAPE": 35.272735370827405,
+      "MASE": 5.096471539601665
     },
     "SeasonalNaive": {
-      "RMSE": 213.91336697698105,
-      "MAE": 129.46428571428572,
-      "MAPE": 36.607142857142854,
-      "sMAPE": 22.857142857142858,
-      "MASE": 2.0961802784428483
+      "RMSE": 2277.5865607407036,
+      "MAE": 1477.4464285714287,
+      "MAPE": 18.510642910612514,
+      "sMAPE": 17.395947985447272,
+      "MASE": 2.5910244013323167
     },
     "SeasonalNaive_168": {
-      "RMSE": 213.91336697698105,
-      "MAE": 129.46428571428572,
-      "MAPE": 36.607142857142854,
-      "sMAPE": 22.857142857142858,
-      "MASE": 2.0961802784428483
+      "RMSE": 1864.277951315711,
+      "MAE": 1073.2083333333333,
+      "MAPE": 15.820682005220851,
+      "sMAPE": 12.748688622771173,
+      "MASE": 1.882104775919743
     },
     "ETS": {
-      "RMSE": 208.87748576275996,
-      "MAE": 131.79902887828604,
-      "MAPE": 36.517819156208034,
-      "sMAPE": 23.211175544884117,
-      "MASE": 2.13398253833719
+      "RMSE": 2422.9165189323203,
+      "MAE": 2308.212768828271,
+      "MAPE": 29.59015896797424,
+      "sMAPE": 33.314319795827736,
+      "MASE": 4.047954289133631
     },
     "SARIMA": {
-      "RMSE": 205.64868509619563,
-      "MAE": 154.55040799126476,
-      "MAPE": 38.89796643774909,
-      "sMAPE": 26.510097113018773,
-      "MASE": 2.5023543401887958
+      "RMSE": 1746.980599366619,
+      "MAE": 991.9099474030438,
+      "MAPE": 15.05462427643082,
+      "sMAPE": 12.231154142955864,
+      "MASE": 1.739530332839604
     },
     "ARIMAX+Fourier": {
-      "RMSE": 210.71261935855932,
-      "MAE": 135.08640416065563,
-      "MAPE": 37.11194232773574,
-      "sMAPE": 23.61897476686392,
-      "MASE": 2.1872090416676233
+      "RMSE": 1750.092984296044,
+      "MAE": 1089.423681471524,
+      "MAPE": 15.919897333552324,
+      "sMAPE": 13.469758020293657,
+      "MASE": 1.910541923886438
     },
     "GB (recursive)": {
-      "RMSE": 214.15506822393093,
-      "MAE": 129.9067034900219,
-      "MAPE": 36.68553284036248,
-      "sMAPE": 22.913988050023207,
-      "MASE": 2.1033435467620927
+      "RMSE": 1780.039206702005,
+      "MAE": 1047.1283238954888,
+      "MAPE": 15.690977467637039,
+      "sMAPE": 12.72243408412226,
+      "MASE": 1.8363677938311467
     }
   },
-  "best_model": "Naive",
-  "best_mase": 2.0961802784428483,
+  "best_model": "SARIMA",
+  "best_mase": 1.739530332839604,
   "horizon": 168,
   "strategy": "recursive",
-  "mase_scale_train": 61.76199969329858,
-  "interval_model": "ARIMAX+Fourier",
-  "coverage_95": 0.8511904761904762,
-  "interval_width": 510.0596079712465,
+  "mase_scale_train": 570.2171032475491,
+  "interval_model": "SARIMA",
+  "coverage_95": 0.8571428571428571,
+  "interval_width": 3171.4115720866257,
   "mae_by_day": [
-    250.0,
-    312.5,
-    250.0,
-    93.75,
-    0.0,
-    0.0,
-    0.0
+    3576.8309233057394,
+    487.2338500380499,
+    475.11241788660345,
+    662.1932708106066,
+    408.273220511743,
+    341.66534091134343,
+    992.060608357221
   ],
   "backtest": [
     {
       "Client": "MT_001",
       "Fold": 1,
-      "Train_end": "2014-12-04 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-03 23:00:00",
+      "MASE_SNaive24": 0.3690662313045644,
+      "MASE_SNaive168": 0.37117518119773335,
+      "MASE_GB": 0.3115196556846753
     },
     {
       "Client": "MT_001",
       "Fold": 2,
-      "Train_end": "2014-12-11 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-10 23:00:00",
+      "MASE_SNaive24": 0.418240379524825,
+      "MASE_SNaive168": 0.46377034489081864,
+      "MASE_GB": 0.3657137033429554
     },
     {
       "Client": "MT_001",
       "Fold": 3,
-      "Train_end": "2014-12-18 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-17 23:00:00",
+      "MASE_SNaive24": 0.5145988775692864,
+      "MASE_SNaive168": 0.4997137860693483,
+      "MASE_GB": 0.43453937360816525
     },
     {
       "Client": "MT_001",
       "Fold": 4,
-      "Train_end": "2014-12-25 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-24 23:00:00",
+      "MASE_SNaive24": 0.48725695509481703,
+      "MASE_SNaive168": 0.5800170318852964,
+      "MASE_GB": 0.4191004612627932
     },
     {
       "Client": "MT_050",
       "Fold": 1,
-      "Train_end": "2014-12-04 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-03 23:00:00",
+      "MASE_SNaive24": 1.2049198951924636,
+      "MASE_SNaive168": 1.1368196750421735,
+      "MASE_GB": 0.9490281106955393
     },
     {
       "Client": "MT_050",
       "Fold": 2,
-      "Train_end": "2014-12-11 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-10 23:00:00",
+      "MASE_SNaive24": 1.4304030693851164,
+      "MASE_SNaive168": 1.4260181128299187,
+      "MASE_GB": 1.1764044931072313
     },
     {
       "Client": "MT_050",
       "Fold": 3,
-      "Train_end": "2014-12-18 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-17 23:00:00",
+      "MASE_SNaive24": 1.7411823127322708,
+      "MASE_SNaive168": 1.4591141000721477,
+      "MASE_GB": 1.5759537049312238
     },
     {
       "Client": "MT_050",
       "Fold": 4,
-      "Train_end": "2014-12-25 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-24 23:00:00",
+      "MASE_SNaive24": 1.9136829035526295,
+      "MASE_SNaive168": 2.4563511658974733,
+      "MASE_GB": 1.5083591328824166
     },
     {
       "Client": "MT_100",
       "Fold": 1,
-      "Train_end": "2014-12-04 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-03 23:00:00",
+      "MASE_SNaive24": 2.4400786970297803,
+      "MASE_SNaive168": 2.024259475317169,
+      "MASE_GB": 0.8989331949942482
     },
     {
       "Client": "MT_100",
       "Fold": 2,
-      "Train_end": "2014-12-11 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-10 23:00:00",
+      "MASE_SNaive24": 0.8830571729480939,
+      "MASE_SNaive168": 0.5285319042340676,
+      "MASE_GB": 1.023666888694464
     },
     {
       "Client": "MT_100",
       "Fold": 3,
-      "Train_end": "2014-12-18 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
-    },
-    {
-      "Client": "MT_100",
-      "Fold": 4,
-      "Train_end": "2014-12-25 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
-    },
-    {
-      "Client": "MT_200",
-      "Fold": 1,
-      "Train_end": "2014-12-04 00:00:00",
-      "MASE_SNaive24": 0.0,
+      "Train_end": "2014-12-17 23:00:00",
+      "MASE_SNaive24": 0.8843643041990149,
       "MASE_SNaive168": 0.0,
-      "MASE_GB": 0.008454314707743712
+      "MASE_GB": 0.9791755480576384
+    },
+    {
+      "Client": "MT_100",
+      "Fold": 4,
+      "Train_end": "2014-12-24 23:00:00",
+      "MASE_SNaive24": 1.8572853916635037,
+      "MASE_SNaive168": 1.0767334103289643,
+      "MASE_GB": 1.7439999948176854
+    },
+    {
+      "Client": "MT_200",
+      "Fold": 1,
+      "Train_end": "2014-12-03 23:00:00",
+      "MASE_SNaive24": 1.727417919919562,
+      "MASE_SNaive168": 1.137788936562247,
+      "MASE_GB": 0.9421724264234814
     },
     {
       "Client": "MT_200",
       "Fold": 2,
-      "Train_end": "2014-12-11 00:00:00",
-      "MASE_SNaive24": 0.0,
-      "MASE_SNaive168": 0.0,
-      "MASE_GB": 0.007962634733435331
+      "Train_end": "2014-12-10 23:00:00",
+      "MASE_SNaive24": 0.7017495938758103,
+      "MASE_SNaive168": 0.7795550524332913,
+      "MASE_GB": 0.6416636273221575
     },
     {
       "Client": "MT_200",
       "Fold": 3,
-      "Train_end": "2014-12-18 00:00:00",
-      "MASE_SNaive24": 0.0,
-      "MASE_SNaive168": 0.0,
-      "MASE_GB": 0.00937079481917314
+      "Train_end": "2014-12-17 23:00:00",
+      "MASE_SNaive24": 0.9961604546319225,
+      "MASE_SNaive168": 1.2696451191574856,
+      "MASE_GB": 1.1561936904131151
     },
     {
       "Client": "MT_200",
       "Fold": 4,
-      "Train_end": "2014-12-25 00:00:00",
-      "MASE_SNaive24": 2.0961802784428483,
-      "MASE_SNaive168": 2.0961802784428483,
-      "MASE_GB": 2.1033435467620927
+      "Train_end": "2014-12-24 23:00:00",
+      "MASE_SNaive24": 2.5910244013323167,
+      "MASE_SNaive168": 1.882104775919743,
+      "MASE_GB": 1.8350165532611786
     },
     {
       "Client": "MT_300",
       "Fold": 1,
-      "Train_end": "2014-12-04 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-03 23:00:00",
+      "MASE_SNaive24": 0.6651116495581272,
+      "MASE_SNaive168": 0.8796637945768778,
+      "MASE_GB": 0.6597456078307213
     },
     {
       "Client": "MT_300",
       "Fold": 2,
-      "Train_end": "2014-12-11 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-10 23:00:00",
+      "MASE_SNaive24": 0.33351698438298255,
+      "MASE_SNaive168": 0.38731004638023786,
+      "MASE_GB": 0.6849697489981668
     },
     {
       "Client": "MT_300",
       "Fold": 3,
-      "Train_end": "2014-12-18 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-17 23:00:00",
+      "MASE_SNaive24": 0.46396007485963814,
+      "MASE_SNaive168": 0.4046163443543356,
+      "MASE_GB": 0.5447280027776925
     },
     {
       "Client": "MT_300",
       "Fold": 4,
-      "Train_end": "2014-12-25 00:00:00",
-      "MASE_SNaive24": NaN,
-      "MASE_SNaive168": NaN,
-      "MASE_GB": NaN
+      "Train_end": "2014-12-24 23:00:00",
+      "MASE_SNaive24": 0.7571856079059085,
+      "MASE_SNaive168": 0.41645208434824976,
+      "MASE_GB": 0.6768583711471093
     }
   ],
   "backtest_by_client": [
     {
       "Client": "MT_001",
-      "MASE_GB_mean": NaN,
-      "MASE_GB_std": NaN,
-      "SNaive24_mean": NaN,
-      "SNaive168_mean": NaN
+      "MASE_GB_mean": 0.3827182984746473,
+      "MASE_GB_std": 0.055879300245748886,
+      "SNaive24_mean": 0.4472906108733732,
+      "SNaive168_mean": 0.47866908601079916
     },
     {
       "Client": "MT_050",
-      "MASE_GB_mean": NaN,
-      "MASE_GB_std": NaN,
-      "SNaive24_mean": NaN,
-      "SNaive168_mean": NaN
+      "MASE_GB_mean": 1.3024363604041027,
+      "MASE_GB_std": 0.2932560590557507,
+      "SNaive24_mean": 1.57254704521562,
+      "SNaive168_mean": 1.6195757634604284
     },
     {
       "Client": "MT_100",
-      "MASE_GB_mean": NaN,
-      "MASE_GB_std": NaN,
-      "SNaive24_mean": NaN,
-      "SNaive168_mean": NaN
+      "MASE_GB_mean": 1.1614439066410092,
+      "MASE_GB_std": 0.39178554117268427,
+      "SNaive24_mean": 1.5161963914600982,
+      "SNaive168_mean": 0.9073811974700502
     },
     {
       "Client": "MT_200",
-      "MASE_GB_mean": 0.5322828227556112,
-      "MASE_GB_std": 1.047373978559017,
-      "SNaive24_mean": 0.5240450696107121,
-      "SNaive168_mean": 0.5240450696107121
+      "MASE_GB_mean": 1.1437615743549832,
+      "MASE_GB_std": 0.5068624193179758,
+      "SNaive24_mean": 1.504088092439903,
+      "SNaive168_mean": 1.2672734710181917
     },
     {
       "Client": "MT_300",
-      "MASE_GB_mean": NaN,
-      "MASE_GB_std": NaN,
-      "SNaive24_mean": NaN,
-      "SNaive168_mean": NaN
+      "MASE_GB_mean": 0.6415754326884224,
+      "MASE_GB_std": 0.06541542218591677,
+      "SNaive24_mean": 0.5549435791766641,
+      "SNaive168_mean": 0.5220105674149252
     }
   ],
-  "backtest_mean_mase_mt200": 0.5322828227556112,
-  "backtest_std_mase_mt200": 1.047373978559017,
+  "backtest_mean_mase_mt200": 1.1437615743549832,
+  "backtest_std_mase_mt200": 0.5068624193179758,
   "leakage_demo": {
-    "shuffle_with_leak_r2": 0.9847756757780258,
-    "timesplit_with_leak_r2": 0.6809225236363219,
-    "honest_r2": 0.6657958820974473
+    "shuffle_with_leak_r2": 0.9768644538879759,
+    "timesplit_with_leak_r2": 0.9444105782454186,
+    "honest_r2": 0.9253678745928041
   },
   "strategy_comparison": [
     {
       "Model": "GB (recursive)",
-      "RMSE": 214.15506822393093,
-      "MAE": 129.9067034900219,
-      "sMAPE": 22.913988050023207,
-      "MASE": 2.1033435467620927
+      "RMSE": 1780.039206702005,
+      "MAE": 1047.1283238954888,
+      "sMAPE": 12.72243408412226,
+      "MASE": 1.8363677938311467
     },
     {
       "Model": "GB (direct)",
-      "RMSE": 218.7810392508931,
-      "MAE": 142.88362492879045,
-      "sMAPE": 24.59826242968298,
-      "MASE": 2.313455290280925
+      "RMSE": 1213.0983556221706,
+      "MAE": 961.8953673242113,
+      "sMAPE": 11.464609536645243,
+      "MASE": 1.6868932233809593
     }
   ],
-  "direct_train_seconds": 46.06556844711304
+  "direct_train_seconds": 46.51357650756836
 }

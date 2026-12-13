@@ -18,6 +18,6 @@
     168
   ],
   "strategy": "recursive",
-  "best_model": "Naive",
-  "best_model_kind": "baseline_config"
+  "best_model": "SARIMA",
+  "best_model_kind": "sarimax_bundle"
 }
